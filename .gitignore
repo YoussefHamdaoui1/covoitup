@@ -1,0 +1,11 @@
+# Photos de profil envoyées par les utilisateurs
+uploads/*
+!uploads/.gitkeep
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log

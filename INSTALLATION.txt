@@ -1,0 +1,48 @@
+=====================================================
+  CovoitUp - Installation sur votre PC (5 minutes)
+=====================================================
+
+1) Installer XAMPP (si ce n'est pas déjà fait)
+   https://www.apachefriends.org  -> télécharger pour Windows, installer.
+
+2) Copier le projet
+   Extraire ce zip, puis copier le dossier "covoitup" dans :
+       C:\xampp\htdocs\
+   => vous devez obtenir : C:\xampp\htdocs\covoitup\index.php
+
+3) Démarrer les serveurs
+   Ouvrir "XAMPP Control Panel" -> cliquer sur Start pour Apache ET MySQL
+   (les deux lignes deviennent vertes).
+
+4) Créer la base de données
+   - Ouvrir http://localhost/phpmyadmin
+   - Onglet "Importer" -> "Choisir un fichier" -> covoitup\sql\covoiturage.sql
+   - Cliquer sur "Importer" (ou "Exécuter") en bas de la page.
+   La base "covoitup" est créée avec des données de démonstration.
+
+5) Ouvrir le site
+       http://localhost/covoitup/
+   (Ctrl+F5 si l'affichage semble ancien)
+
+-----------------------------------------------------
+ Comptes de démonstration
+-----------------------------------------------------
+ Administrateur : admin@covoitup.ma   / Admin123!
+ Conducteur     : youssef@covoitup.ma / Test1234
+ Conductrice    : maria@covoitup.ma   / Test1234
+ Passager       : adam@covoitup.ma    / Test1234
+ Passagère      : hanaa@covoitup.ma   / Test1234
+
+-----------------------------------------------------
+ Problèmes fréquents
+-----------------------------------------------------
+ - "Connexion à la base impossible" : MySQL n'est pas démarré dans XAMPP,
+   ou l'étape 4 (import du fichier SQL) n'a pas été faite.
+ - Apache ne démarre pas (port 80 occupé) : fermer Skype / IIS / un autre
+   serveur, ou changer le port d'Apache dans XAMPP.
+ - Aucun trajet "à venir" : les dates de démo sont calculées le jour de
+   l'import. Réimporter sql/covoiturage.sql pour les remettre à jour.
+ - MySQL avec mot de passe : modifier DB_USER / DB_PASS dans config/db.php.
+
+ Astuce : l'icône palette en haut à droite permet de changer le thème de
+ couleur et de passer en mode sombre.
