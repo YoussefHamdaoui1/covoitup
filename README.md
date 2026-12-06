@@ -294,7 +294,7 @@ Les diagrammes sont dans [`docs/uml/UML_CovoitUp_diagrammes.pdf`](docs/uml/UML_C
 | **Hamdaoui Youssef** | [@YoussefHamdaoui1](https://github.com/YoussefHamdaoui1) | Back-end : trajets, recherche, réservations, mode Entre Elles, notifications |
 | **Haddouch Maria** | [@haddouchmaria58-lab](https://github.com/haddouchmaria58-lab) | Base de données, utilisateurs, véhicules, administration |
 | **Hajouni Hanaa** | [@hajounih062-alt](https://github.com/hajounih062-alt) | Front-end : maquettes, charte graphique, intégration HTML/CSS, responsive |
-| **Gharbal Adam** | [@Wexar-adam](https://github.com/Wexar-adam) | Conception UML, JavaScript, profil, avis, signalements, tests |
+| **Gharbal Adam** | [@Wexar-adam](https://github.com/Wexar-adam) | Conception UML, JavaScript, profil, avis, signalements, test |
 
 Encadrante : **Pr. Hajar LAZAR**
 
