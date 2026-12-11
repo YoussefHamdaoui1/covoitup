@@ -1,5 +1,5 @@
 <div align="center">
-
+   
 <img src="assets/img/logo.svg" alt="Logo CovoitUp" width="96">
 
 # CovoitUp
@@ -15,7 +15,6 @@ Partagez la route, divisez les frais, voyagez en confiance.
 ![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
 
 </div>
-
 ---
 
 ## Sommaire
@@ -212,7 +211,7 @@ covoitup/
 │   └── img/logo.svg           Logo
 ├── uploads/                   Photos de profil (non versionnées)
 ├── sql/
-│   ├── covoiturage.sql        Création de la base + données de démonstration
+│   ├── covoiturage.sql        Création de la base & données de démonstration
 │   └── migration_entre_elles.sql
 ├── docs/uml/                  Diagrammes UML (PDF)
 ├── INSTALLATION.txt           Guide d'installation rapide
