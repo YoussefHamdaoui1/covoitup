@@ -301,6 +301,6 @@ Encadrante : **Pr. Hajar LAZAR**
 
 <div align="center">
 
-© 2026 CovoitUp · ENSA El Jadida · Cycle ingénieur ISIC · 2026 – 2027
+© 2026 CovoitUp · ENSA El Jadida · Cycle ingénieur ISIC · 2026 – 2027.
 
 </div>
